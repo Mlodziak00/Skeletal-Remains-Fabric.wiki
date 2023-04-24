@@ -18,7 +18,7 @@ This page showcases what types of skeletons the mod adds.
 
 ![Charred Skeleton (Not A Wither Skeleton)](https://i.imgur.com/btbWGor.png)
 ## Charred
-### Nether Variant of the Skeleton (Not a Wither Skeleton)
+### Nether Variant of the Skeleton
 
 -Shoots arrows that are lit on fire.
 -Has similar drops to the Wither Skeleton
