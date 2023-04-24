@@ -1,0 +1,1 @@
+This page showcases new Items the mod adds.
