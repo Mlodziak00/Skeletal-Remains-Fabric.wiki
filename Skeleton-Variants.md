@@ -31,3 +31,11 @@ This page showcases what types of skeletons the mod adds.
 -Shoots arrows that travel trough water with ease.
 -Cannot swim, staying near the bottom of the ocean
 -On death drops Tidal Arrows, as well as Seagrass
+
+![Forest Skeleton](https://i.imgur.com/hqLC11l.png)
+## Fallen
+### Forest Variant of the Skeleton
+
+-Instead of using a Bow, uses a Sword
+-Drops Bones and Iron Ingots (Special loot later on in the development)
+-Spawns In a New Ruined Church Structure
