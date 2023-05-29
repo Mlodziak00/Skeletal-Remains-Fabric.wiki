@@ -9,5 +9,5 @@ This page showcases new Items the mod adds.
 ![Will O' Bow](https://i.imgur.com/dECrakd.png)
 ## Will O' Bow
 
-- This arrow travels trough water with ease, water doesn't affect it at all
+- Shoots Slowing arrows (Replaces normal ones) that Slows down Enemys
 - Can rarely be obtained trough slaying The Swamped Skeleton 
