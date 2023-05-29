@@ -39,3 +39,11 @@ This page showcases what types of skeletons the mod adds.
 -Instead of using a Bow, uses a Sword
 -Drops Bones and Iron Ingots (Special loot later on in the development)
 -Spawns In a New Ruined Church Structure
+
+![Swamp/Mangrove Skeleton](https://i.imgur.com/RatSVUY.png)
+## Swamped
+### Swamp Variant of the Skeleton
+
+-Instead of using a noraml Bow, uses a Will O' Bow (Look in Wiki Items)
+-Drops Bones and Mud Blocks and rarely it's Will O' Bow
+-Spawns In Swamps and Mangrove Swamps
