@@ -45,5 +45,13 @@ This page showcases what types of skeletons the mod adds.
 ### Swamp Variant of the Skeleton
 
 - Instead of using a normal Bow, uses a Will O' Bow (Look in Wiki Items)
-- Drops Bones and Mud Blocks and rarely it's Will O' Bow
+- Drops Bones, Mud Blocks and rarely it's Will O' Bow
 - Spawns In Swamps and Mangrove Swamps
+
+![Desert Skeleton](https://i.imgur.com/5VUyQkx.png)
+## Deserter
+### Desert Variant of the Skeleton
+
+- Instead of using a Bow, uses either a Crossbow or a Sand Bane (Look in wiki Items)
+- Drops Bones, Sand and rarely it's Enchanted Sand Shards
+- Spawns In Deserts
